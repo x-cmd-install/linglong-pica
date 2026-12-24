@@ -46,3 +46,27 @@
   status: untrusted
   maintainers:
     - packages@deepin.com
+- repo: vaur
+  srcname: linglong-pica
+  binname: linglong-pica
+  visiblename: linglong-pica
+  version: 1.2.4_1
+  origversion: 1.2.4_1-1
+  status: newest
+  summary: deb package to Linglong package tool.
+  maintainers:
+    - taotieren@aur
+  licenses:
+    - LGPL-3.0-or-later
+- repo: vaur
+  srcname: linglong-pica-git
+  binname: linglong-pica-git
+  visiblename: linglong-pica-git
+  version: 1.2.8.r0.gbc6f19d
+  origversion: 1.2.8.r0.gbc6f19d-2
+  status: rolling
+  summary: deb package to Linglong package tool.
+  maintainers:
+    - taotieren@aur
+  licenses:
+    - LGPL-3.0-or-later
